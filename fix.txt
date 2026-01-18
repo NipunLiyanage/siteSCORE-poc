@@ -1,0 +1,7 @@
+﻿              />
+            </div>
+          </div>
+        )}
+
+        {/* Description View */}
+        {activeTab === 'description' && (

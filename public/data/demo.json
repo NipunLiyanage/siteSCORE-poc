@@ -1,0 +1,70 @@
+{
+  "myBrand": {
+    "company": "Nestlé",
+    "brand": "KitKat",
+    "product": "KitKat",
+    "tagline": "Have a break, have a KitKat"
+  },
+  "competitors": [
+    {
+      "company": "Mars, Inc.",
+      "brand": "Snickers",
+      "product": "Snickers",
+      "taglineFromAgent": "You're not you when you're hungry",
+      "description": "You satisfy any craving in an instant with our bold chocolate flavors.",
+      "valueProp": "Hunger satisfaction through premium ingredients"
+    },
+    {
+      "company": "Mondelez International",
+      "brand": "Cadbury",
+      "product": "Dairy Milk",
+      "taglineFromAgent": "Free the Joy",
+      "description": "Smooth, creamy milk chocolate that brings happiness to every moment.",
+      "valueProp": "Pure joy through quality British chocolate heritage"
+    },
+    {
+      "company": "Ferrero",
+      "brand": "Kinder",
+      "product": "Kinder Bueno",
+      "taglineFromAgent": "Taste the Difference",
+      "description": "A unique combination of smooth chocolate and crispy wafer with a creamy hazelnut filling.",
+      "valueProp": "Premium chocolate experience for special moments"
+    }
+  ],
+  "evaluation": {
+    "dimensions": [
+      { "key": "simplicity", "label": "Simplicity" },
+      { "key": "memorability", "label": "Memorability" },
+      { "key": "clarity", "label": "Clarity" },
+      { "key": "actionability", "label": "Actionability" }
+    ],
+    "scores": {
+      "myBrand": {
+        "simplicity": 7.8,
+        "memorability": 6.4,
+        "clarity": 6.2,
+        "actionability": 7.1
+      },
+      "competitors": [
+        {
+          "simplicity": 7.9,
+          "memorability": 8.0,
+          "clarity": 7.8,
+          "actionability": 8.1
+        },
+        {
+          "simplicity": 8.2,
+          "memorability": 7.6,
+          "clarity": 8.0,
+          "actionability": 7.5
+        },
+        {
+          "simplicity": 7.7,
+          "memorability": 7.9,
+          "clarity": 8.3,
+          "actionability": 7.8
+        }
+      ]
+    }
+  }
+}
